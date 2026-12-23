@@ -19,13 +19,13 @@
 - `Escape` — pause/resume
 - `R` — restart after victory or defeat
 
-## What to demonstrate in the interview
+## What to try first
 
 1. Stay on the opening screen and press `1`, `2`, and `3`.
-2. Explain that walls, physical-object anchors, no-go volumes and safe area are regenerated from layout data.
-3. Choose the L-shaped layout and point out the unavailable upper-right volume.
-4. Press Enter and show that enemies spawn inside the solved playable area.
-5. Mention that the same layout interface can be fed by real scene-mesh data on Quest/PICO/visionOS.
+2. Walls, physical-object anchors, no-go volumes and the safe area are regenerated from the layout data each time.
+3. Choose the L-shaped layout. The upper-right volume is unavailable.
+4. Press Enter. Enemies spawn only inside the solved playable area.
+5. The same layout interface could be fed by real scene-mesh data on Quest, PICO or visionOS.
 
 ## Run from Unity
 

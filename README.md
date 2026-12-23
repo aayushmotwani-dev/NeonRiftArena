@@ -4,7 +4,13 @@ Spatial Rift Lab is a desktop-playable Unity 6.5 portfolio game designed around 
 
 It is an honest simulation, not a commercial room-scanning SDK. Real scene data can replace `SpatialLayoutManager` through a Meta Scene API, PICO spatial-mapping, Apple RoomPlan/visionOS, or another room-mesh provider.
 
-## What is new in version 3
+![Combat in the L-shape loft layout, wave 1 of 4](Preview/Gameplay.png)
+
+| Compact Studio scan | L-Shape Loft scan |
+|---|---|
+| ![Scan result for the compact studio: 32 surfaces, 3 anchors](Preview/Title.png) | ![Scan result for the L-shape loft: 36 surfaces, 3 anchors](Preview/Layout.png) |
+
+## Features
 
 - Three simulated scans: Compact Studio, Wide Lab and L-Shape Loft
 - Scan, constraint-solving and procedural-build presentation flow
