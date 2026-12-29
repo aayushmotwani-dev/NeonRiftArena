@@ -34,7 +34,17 @@ No generated image, texture, 3D model, voice or music asset is shipped with the 
 
 ## Run the finished game
 
-See `RUN_ME_FIRST.md` for exact beginner-friendly instructions.
+Download the Windows ZIP and `SHA256SUMS.txt` from the [latest release](https://github.com/aayushmotwani-dev/NeonRiftArena/releases/latest). The Windows player is unsigned. You can also preview the screenshots above or open the source in Unity.
+
+In PowerShell, from the download folder, run
+
+```powershell
+Get-FileHash .\NeonRiftArena-Windows.zip -Algorithm SHA256
+```
+
+Compare the hash with the entry in `SHA256SUMS.txt`. A match checks file integrity. If the values differ or Windows blocks the app, stop and use the Unity source instructions below.
+
+[Extraction, controls and troubleshooting](RUN_ME_FIRST.md)
 
 ## Open the project
 
