@@ -1,11 +1,18 @@
 # How to Run Spatial Rift Lab
 
-## Fastest method — no Unity needed
+## Windows download
 
-1. Unzip `NeonRiftArena-Windows.zip` to a normal folder.
-2. Keep the `.exe`, `_Data` folder, DLLs and `MonoBleedingEdge` folder together.
-3. Double-click `SpatialRiftLab.exe`.
-4. If Windows shows a SmartScreen message, use **More info → Run anyway** only if the file came from this project folder. The build is unsigned because it is a portfolio build.
+Download the Windows ZIP and `SHA256SUMS.txt` from the [latest release](https://github.com/aayushmotwani-dev/NeonRiftArena/releases/latest). The Windows player is unsigned. You can also preview the screenshots in the README or open the source in Unity.
+
+In PowerShell, from the download folder, run
+
+```powershell
+Get-FileHash .\NeonRiftArena-Windows.zip -Algorithm SHA256
+```
+
+Compare the hash with the entry in `SHA256SUMS.txt`. A match checks file integrity. If the values differ or Windows blocks the app, stop and use the Unity source instructions below.
+
+Extract the full ZIP. Keep the data folder and DLLs beside `SpatialRiftLab.exe`. Open the executable only if you trust the source.
 
 ## Controls
 
