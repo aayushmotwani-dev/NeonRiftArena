@@ -1,8 +1,10 @@
-# Spatial Rift Lab
+# Spatial Rift Lab — adaptive mixed reality in Unity and C#
 
-Spatial Rift Lab is a desktop-playable Unity 6.5 portfolio game designed around the problems of adaptive mixed reality: mapping physical spaces, identifying usable surfaces and anchors, procedurally fitting content to different rooms, keeping the player inside a safe area, and turning the resulting layout into gameplay.
+[Download the Windows build](https://github.com/aayushmotwani-dev/NeonRiftArena/releases/latest)
 
-It is an honest simulation, not a commercial room-scanning SDK. Real scene data can replace `SpatialLayoutManager` through a Meta Scene API, PICO spatial-mapping, Apple RoomPlan/visionOS, or another room-mesh provider.
+How do you fit the same game into a compact studio and an L-shaped loft? I built a desktop simulation that finds usable surfaces and anchors, fits the arena to the room and keeps play inside a defined area. Compare the three simulated scans without a headset.
+
+The desktop version uses Unity 6.5. A headset integration would need to replace the simulated scene data in `SpatialLayoutManager`.
 
 ![Combat in the L-shape loft layout, wave 1 of 4](Preview/Gameplay.png)
 
@@ -69,3 +71,7 @@ Compare the hash with the entry in `SHA256SUMS.txt`. A match checks file integri
 ## Build it yourself
 
 In Unity choose **Neon Rift → Build Interview Demo**. The executable appears in `Build/Windows` (generated locally, not committed). A ready-made copy is in `Builds/NeonRiftArena-Windows.zip`.
+
+---
+
+[Aayush Motwani](https://github.com/aayushmotwani-dev) · [Engineering portfolio](https://aayushmotwani.vercel.app/)
