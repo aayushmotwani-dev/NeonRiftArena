@@ -72,6 +72,10 @@ Compare the hash with the entry in `SHA256SUMS.txt`. A match checks file integri
 
 In Unity choose **Neon Rift → Build Interview Demo**. The executable appears in `Build/Windows` (generated locally, not committed). A ready-made copy is in `Builds/NeonRiftArena-Windows.zip`.
 
+## License
+
+[MIT](LICENSE) for my own code and shaders. The models by Quaternius (CC0) and the Oxanium font (SIL Open Font License) keep their own licenses, see [ATTRIBUTION.md](ATTRIBUTION.md).
+
 ---
 
 [Aayush Motwani](https://github.com/aayushmotwani-dev) · [Engineering portfolio](https://aayushmotwani.vercel.app/)
